@@ -1,0 +1,34 @@
+SERVICE AGREEMENT
+
+1. Parties
+This Service Agreement is made between Acme Technologies Pvt Ltd ("Provider")
+and Bright Retail LLP ("Client").
+
+2. Term
+This Agreement begins on 1 January 2027 and continues for twelve months.
+It renews automatically for successive twelve month periods unless either
+party gives written notice of non-renewal at least sixty days before the
+renewal date.
+
+3. Payment
+The Client shall pay the Provider a monthly fee of 50000 rupees. Invoices
+are due within thirty days of the invoice date. Late payments attract
+interest of one percent per month.
+
+4. Termination
+Either party may terminate this Agreement upon thirty days prior written
+notice to the other party. The Provider may terminate immediately if the
+Client fails to pay an invoice within forty five days of its due date.
+
+5. Confidentiality
+Each party shall keep the other party's confidential information secret for
+three years after this Agreement ends.
+
+6. Liability
+Neither party shall be liable for indirect or consequential damages. The
+Provider's total liability under this Agreement shall not exceed the fees
+paid in the preceding three months.
+
+7. Governing Law
+This Agreement is governed by the laws of India. Disputes shall be resolved
+by the courts of Bengaluru.
